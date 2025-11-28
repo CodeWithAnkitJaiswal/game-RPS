@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Playwrite+DE+SAS:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body data-theme="dark">
+    <div class="container">
+        <div class="controls" id="controlSection">
+            <div class="titleBar">
+                <img src="./img/close-circle-svgrepo-com.svg" alt="X" id="closeControls">
+                <h3>Game Controls</h3>
+            </div>
+            <div class="roundSelector">
+                <p class="roundDisplay">Rounds <span id="roundCount">3</span></p>
+                <div class="roundSlider">
+                    <button id="decRound">-</button>
+                    <input type="range" id="roundSlider" min="1" max="10" value="3" step="1">
+                    <button id="incRound">+</button>
+                </div>
+            </div>
+            <div class="timeSelector">
+                <p class="timeDisplay">Time per round (sec)<span><span id="timeCount">30</span></span>
+                </p>
+                <div class="timeSlider">
+                    <button id="decTime">-</button>
+                    <input type="range" id="timeSlider" min="10" max="60" value="30" step="5">
+                    <button id="incTime">+</button>
+                </div>
+            </div>
+        </div>
+        <main id="main">
+            <div class="settingBtn" id="settings">
+                <img src="./img/settings.svg" alt="setting">
+            </div>
+
+            <div class="countdown" id="startCountBox">
+                <span id="playCountdown">3</span>
+            </div>
+            <div class="title">
+                <h1>Rock Paper Scissors</h1>
+                <div class="detailBox">
+                    <p id="you">Your Score - <span id="yourScore">0</span></p>
+                    <p id="opponent">Opponent Score - <span id="opponentScore">0</span></p>
+                </div>
+            </div>
+            <p id="round">Round - <span id="roundNo">0</span></p>
+
+            <div class="result" id="result"></div>
+
+            <div class="waitingScreen">
+                <div class="waiting">
+                    <img src="img/anim-left.png" alt="start" class="left">
+                    <button id="startGame" class="playBtn" type="button">Start</button>
+                    <img src="img/anim-right.png" alt="start" class="right">
+                </div>
+                <div class="roundDetailsModal" id="roundModal">
+                    <div class="timerBox">
+                        <p><span id="timer">30</span>s</p>
+                    </div>
+
+                </div>
+                <!-- <div class="spreaders">try moving rock paper scissors</div> -->
+            </div>
+            <!-- round modal -->
+            <div class="optionBox">
+                <button class="rock option" id="rock" data-choice="rock">
+                    <img src="img/rock.png" alt="rock">
+                </button>
+                <button class="paper option" id="paper" data-choice="paper">
+                    <img src="img/paper.png" alt="paper">
+                </button>
+                <button class="scissors option" id="scissors" data-choice="scissors">
+                    <img src="img/scissors.png" alt="scissors">
+                </button>
+            </div>
+            <div id="endGame">
+                <img src="img/exit.svg" alt="exit">
+            </div>
+        </main>
+
+    </div>
+    <script src="app.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
